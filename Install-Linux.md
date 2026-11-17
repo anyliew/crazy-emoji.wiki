@@ -72,7 +72,7 @@ cp libcrazy_emoji.so "$MEME_HOME/libraries/"
 $MEME_HOME
 ├── config.toml
 ├── libraries
-│   └── libcrazy_emoji.so     ← 本仓库产物
+│   └── libcrazy_emoji.so   ← 本仓库产物
 ├── resources
 │   ├── fonts
 │   └── images

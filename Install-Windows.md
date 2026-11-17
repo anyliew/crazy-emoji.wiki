@@ -63,7 +63,7 @@ Copy-Item .\crazy_emoji.dll "$env:MEME_HOME\libraries\" -Force
 %MEME_HOME%
 ├── config.toml
 ├── libraries
-│   └── crazy_emoji.dll       ← 本仓库产物
+│   └── crazy_emoji.dll     ← 本仓库产物
 ├── resources
 │   ├── fonts
 │   └── images
